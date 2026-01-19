@@ -1,0 +1,21 @@
+# Core
+numpy==1.24.1
+pandas>=1.5
+tqdm
+scikit-learn
+ml-collections
+rasterio
+torch
+
+# Deep learning
+torchmetrics>=0.11
+segmentation-models-pytorch>=0.3
+
+# Augmentation
+albumentations>=1.3
+
+# NLP / Transformers
+transformers>=4.35
+
+# CRF / segmentation utils
+crfseg
