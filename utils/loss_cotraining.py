@@ -43,7 +43,8 @@ class CoTrainingLoss(nn.Module):
 
         loss_ce = loss_map.mean()
         
-        loss_masked = (loss_map * gate).sum() / (gate.sum() + self.eps)
+        ce_gate = gate.squeeze(1)
+        loss_masked = (loss_map * ce_gate).sum() / (ce_gate.sum() + self.eps)
 
         loss = (1 - self.alpha) * loss_ce + self.alpha * loss_masked
 
